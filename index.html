@@ -548,7 +548,7 @@
     }
   </style>
 </head>
-<body class="sandbox">
+<body class="prod">
 
   <header>
     <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -557,8 +557,8 @@
     </div>
 
     <div class="env-switcher">
-      <button class="env-btn active-sandbox" id="btn-sandbox" onclick="switchEnv('sandbox')">Sandbox</button>
-      <button class="env-btn" id="btn-prod" onclick="switchEnv('prod')">Prod</button>
+      <button class="env-btn" id="btn-sandbox" onclick="switchEnv('sandbox')">Sandbox</button>
+      <button class="env-btn active-prod" id="btn-prod" onclick="switchEnv('prod')">Prod</button>
     </div>
 
     <div class="search-wrap">
@@ -595,7 +595,7 @@
     },
   };
 
-  let currentEnv = "sandbox";
+  let currentEnv = "prod";
 
   // ── Entity list ────────────────────────────────────────────
   // etn = Dynamics logical name used in record URL.
